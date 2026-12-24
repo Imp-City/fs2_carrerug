@@ -211,7 +211,7 @@ ammotocliff(){
 	SendInput, {Space up}
 	ns(500)
 	wheelups(20)
-	dllmove(0,-470)
+	dllmove(0,-475)
 }
 
 firetillmorning(firedelay) {
@@ -226,7 +226,7 @@ firetillmorning(firedelay) {
 			if Timer(600)
 				return -1
 			start := A_TickCount
-			while (A_TickCount - start < 1000) {
+			while (A_TickCount - start < 1500) {
 				click, down
 				if MorningFire(firedelay)
 					return 1
@@ -288,7 +288,7 @@ DllmoveOffset() {
         recoverycycle := 0
         return 3
     }
-    return 4
+    return 3
 }
 runWaveBlock(startWave, endWave, fireDelay) {
 	global wave, curendwave, statusClient, width, height
@@ -437,7 +437,7 @@ premRefill(ulist, perks := 1) {
 	SendInput, {Space up}
 	ns(500)
 	wheelups(20)
-	dllmove(0,-465)
+	dllmove(0,-468)
 	if (waitfordawn(0))
 		return 1
 	sleep, 1000

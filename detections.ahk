@@ -98,7 +98,7 @@ privategame(){
             return 1
         chick(155, 585) ;PRIVATE GAME
         sleep, 1000
-        if findpx(1018, 621, 1019, 682, 0xCD0C0B, 3)
+        if findpx(1007, 75, 1007, 175, 0xFFFFFF)
             Return 0
         if faultcheck()
             return 1
